@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><!-- the logo flower, redrawn because the supplied JPG is too small to enlarge -->
+<circle cx="50" cy="50" r="50" fill="#172360"/><g fill="#fbf8f1">
+<path transform="rotate(0 50 50)" d="M50 41C44 33 40 25 40 19a10 10 0 0 1 20 0c0 6-4 14-10 22z"/>
+<path transform="rotate(45 50 50)" d="M50 41C44 33 40 25 40 19a10 10 0 0 1 20 0c0 6-4 14-10 22z"/>
+<path transform="rotate(90 50 50)" d="M50 41C44 33 40 25 40 19a10 10 0 0 1 20 0c0 6-4 14-10 22z"/>
+<path transform="rotate(135 50 50)" d="M50 41C44 33 40 25 40 19a10 10 0 0 1 20 0c0 6-4 14-10 22z"/>
+<path transform="rotate(180 50 50)" d="M50 41C44 33 40 25 40 19a10 10 0 0 1 20 0c0 6-4 14-10 22z"/>
+<path transform="rotate(225 50 50)" d="M50 41C44 33 40 25 40 19a10 10 0 0 1 20 0c0 6-4 14-10 22z"/>
+<path transform="rotate(270 50 50)" d="M50 41C44 33 40 25 40 19a10 10 0 0 1 20 0c0 6-4 14-10 22z"/>
+<path transform="rotate(315 50 50)" d="M50 41C44 33 40 25 40 19a10 10 0 0 1 20 0c0 6-4 14-10 22z"/>
+<circle cx="50" cy="50" r="6"/></g></svg>
