@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Home | Hamilton County Latin Dance</title>
+<meta name="description" content="Latin Night dance socials and intro Latin dance classes in Hamilton County and the Indianapolis suburbs.">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@800&amp;family=Hanken+Grotesk:wght@400;600&amp;display=swap">
+<link rel="stylesheet" href="site.css?v=14">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="deep"><div class="container top"><a class="home" href="index.html"><span class="logo"><img src="hamiltoncountylatindance_logo_lowres.jpg" alt="Hamilton County Latin Dance" width="150" height="150"></span></a><nav aria-label="Main"><a href="index.html" aria-current="page">Home</a><a href="about.html">About</a><a href="services.html">Services</a><a href="gallery.html">Gallery</a><a href="events.html">Events</a></nav></div></header>
+<main id="main" tabindex="-1">
+<section class="banner banner--home"><img class="ph ph--floor " src="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Salsa_dancing_-_Cuban_Salsa_Leuven.jpg/1280px-Salsa_dancing_-_Cuban_Salsa_Leuven.jpg" srcset="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Salsa_dancing_-_Cuban_Salsa_Leuven.jpg/960px-Salsa_dancing_-_Cuban_Salsa_Leuven.jpg 960w, https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Salsa_dancing_-_Cuban_Salsa_Leuven.jpg/1280px-Salsa_dancing_-_Cuban_Salsa_Leuven.jpg 1280w" sizes="100vw" alt="A busy salsa social on a warmly lit dance floor" fetchpriority="high"><div class="container">
+<h1>Come dance Latin Night</h1><p class="lead">Dance socials and beginner classes around Hamilton County.</p>
+<p class="actions"><a class="btn" href="events.html">See events</a><a class="btn btn--quiet" href="services.html#classes">Classes</a></p>
+</div></section>
+<div class="band" aria-hidden="true"></div>
+<section class="doors">
+<a class="door" href="events.html"><img class="ph ph--night " src="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Strandbar_berlin.jpg/1280px-Strandbar_berlin.jpg" srcset="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Strandbar_berlin.jpg/960px-Strandbar_berlin.jpg 960w, https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Strandbar_berlin.jpg/1280px-Strandbar_berlin.jpg 1280w" sizes="100vw" alt="People social dancing outdoors at dusk" loading="lazy"><div><h2>Socials</h2><p>Latin Night at local venues, for adults. Some venues welcome families.</p></div></a>
+<a class="door" href="services.html#classes"><img class="ph ph--class " src="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Salsa_dance_class_121218-A-TT389-135.jpg/1280px-Salsa_dance_class_121218-A-TT389-135.jpg" srcset="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Salsa_dance_class_121218-A-TT389-135.jpg/960px-Salsa_dance_class_121218-A-TT389-135.jpg 960w, https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Salsa_dance_class_121218-A-TT389-135.jpg/1280px-Salsa_dance_class_121218-A-TT389-135.jpg 1280w" sizes="100vw" alt="Partners learning a turn in a dance class" loading="lazy"><div><h2>Intro classes</h2><p>Start from the beginning and learn the basics of Latin dance.</p></div></a>
+</section>
+<section class="container split pad" id="contact">
+<div><h2>Say hello</h2><p class="lead">Questions about a class or a social? Send a note.</p></div>
+<form id="contact-form" method="post">
+<label>Name<input name="name" autocomplete="name" required></label>
+<label>Email<input name="email" type="email" autocomplete="email" required></label>
+<label>Message<textarea name="message" rows="5" required></textarea></label>
+<button class="btn" type="submit">Write email</button>
+<p id="form-note" role="status"></p>
+</form>
+</section>
+<script>
+// shortcut: sends through the visitor's own email app; use a form service if messages go missing
+document.getElementById('contact-form').addEventListener('submit', function (e) {
+  e.preventDefault();
+  var f = new FormData(e.target);
+  location.href = 'mailto:hamiltoncountylatindance@gmail.com?subject=' + encodeURIComponent('Question from ' + f.get('name')) +
+    '&body=' + encodeURIComponent(f.get('message') + '\n\n' + f.get('name') + '\n' + f.get('email'));
+  document.getElementById('form-note').textContent = 'Press send in your email app. If it did not open, write to hamiltoncountylatindance@gmail.com.';
+});
+</script>
+</main>
+<div class="band" aria-hidden="true"></div>
+<footer class="deep foot"><div class="container">
+<p class="foot__name">Hamilton County Latin Dance</p>
+<p><a href="mailto:hamiltoncountylatindance@gmail.com">hamiltoncountylatindance@gmail.com</a></p>
+<p class="links"><a href="https://www.instagram.com/hamiltoncountylatindance">Instagram</a><a href="https://www.facebook.com/share/1AEWHG5sTY/">Facebook</a><a href="index.html#contact">Contact</a></p>
+<!-- <p class="credits">Stand-in photos: <a href="https://commons.wikimedia.org/wiki/File:Salsa_dancing_-_Cuban_Salsa_Leuven.jpg">Sean Reniers</a> (CC BY-SA 4.0), <a href="https://commons.wikimedia.org/wiki/File:Salsa_dance_class_121218-A-TT389-135.jpg">US Army</a> (public domain), <a href="https://commons.wikimedia.org/wiki/File:Strandbar_berlin.jpg">Bernd Schönberger</a> (CC BY-SA 4.0)</p> -->
+</div></footer>
+</body>
+</html>

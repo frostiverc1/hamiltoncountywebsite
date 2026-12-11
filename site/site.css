@@ -1,0 +1,114 @@
+/* Hallmark · shape: night out · genre: editorial · theme: brand (client logo, cobalt and terracotta) · job: attend · draw: none · redesign: full
+ * hero: full-bleed photograph · nav: logo and links on cobalt · footer: cobalt colophon · imagery: freely licensed stand-in photographs · signature: the dance floor filling the first screen
+ * axes: light/grotesk-sans/chromatic-blue · posture: committed · contrast: pass · fold: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P4 H5 E4 S4 R4 V4 · weakest: P, stand-in photos are not the client's events */
+/* waive: drawn tile art, client asked for Talavera tiles and her pictures are not here yet */
+@import url("./tokens.css?v=5");
+@import url("./base.css?v=6");
+
+h1, h2 { line-height: 0.98; letter-spacing: -0.02em; }
+h2 { font-size: var(--text-section); }
+.skip { position: absolute; left: var(--space-xs); top: -10rem; z-index: var(--z-toast); padding: var(--space-sm) var(--space-md); background: var(--color-paper); color: var(--color-ink); }
+.skip:focus { top: var(--space-xs); }
+.deep { background: var(--color-deep); color: var(--color-on-deep); }
+.deep :focus-visible, .banner :focus-visible { outline-color: var(--color-clay-light); }
+.tinted { background: var(--color-paper-2); }
+.pad { padding-block: var(--section-gap-s); }
+.pad > h2 { margin-bottom: var(--space-xl); }
+.split { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-2xl); align-items: start; }
+.split > div > * + *, .banner .container > * + *, .half > div > * + * { margin-top: var(--space-md); }
+
+.top { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: var(--space-sm); padding-block: var(--space-sm); }
+/* crops the black square off the supplied JPG; delete once a transparent logo arrives */
+.logo { display: block; width: 7.5rem; aspect-ratio: 133 / 82; overflow: hidden; border-radius: 50%; }
+.logo img { width: 112.8%; max-width: none; margin: -25.6% 0 0 -6%; }
+.home { border-radius: 50%; }
+nav, .links { display: flex; flex-wrap: wrap; gap: var(--space-xs) var(--space-xl); }
+.links a { padding-block: var(--space-xs); }
+nav a { padding-block: var(--space-xs); font-weight: 600; text-decoration: none; }
+nav a:hover, nav a[aria-current] { text-decoration: underline; text-decoration-color: var(--color-clay-light); text-decoration-thickness: 3px; text-underline-offset: 0.5em; }
+
+.ph { display: block; width: 100%; height: 100%; object-fit: cover; background: var(--color-paper-3); }
+.ph--floor { object-position: 30% 75%; }
+
+.banner { position: relative; display: grid; align-items: end; min-height: 24rem; background: var(--color-deep); color: var(--color-on-deep); }
+.banner > * { grid-area: 1 / 1; min-width: 0; }
+.banner > .ph { position: absolute; inset: 0; }
+.banner::after { content: ""; grid-area: 1 / 1; align-self: stretch; z-index: var(--z-base); background: linear-gradient(20deg, var(--color-deep) 15%, color-mix(in oklab, var(--color-deep) 75%, transparent) 45%, transparent 80%); }
+.banner > .container { position: relative; z-index: var(--z-raised); padding-block: var(--space-2xl); }
+.banner h1 { color: var(--color-on-deep); }
+.banner--home { min-height: min(42rem, calc(100svh - 6rem)); }
+.banner--home h1 { max-width: 11ch; font-size: clamp(3.25rem, 8vw, 7rem); }
+.actions { display: flex; flex-wrap: wrap; gap: var(--space-sm); }
+
+.band { height: 40px; background: url("tile-blue.svg") center / 40px repeat-x; }
+
+.doors { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-2xs); }
+.door { position: relative; display: grid; align-items: end; height: 32rem; color: var(--color-on-deep); text-decoration: none; overflow: hidden; }
+.door > * { grid-area: 1 / 1; }
+.door > .ph { position: absolute; inset: 0; transition: transform var(--dur-long) var(--ease-out); }
+.door:hover > .ph { transform: scale(1.04); }
+.door > div { position: relative; z-index: var(--z-raised); padding: var(--space-3xl) var(--gutter) var(--space-xl); background: linear-gradient(transparent, color-mix(in oklab, var(--color-deep) 92%, transparent) 55%); }
+.door h2 { margin-bottom: var(--space-sm); color: var(--color-on-deep); text-decoration: underline; text-decoration-color: var(--color-clay-light); text-decoration-thickness: 4px; text-underline-offset: 0.2em; }
+
+.half { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); min-height: 34rem; }
+.half > .ph { min-height: 20rem; }
+.half > div { align-self: center; padding: var(--space-2xl) var(--gutter); }
+.half h1 { font-size: var(--text-section); }
+.half--flip { background: var(--color-deep); color: var(--color-on-deep); }
+.half--flip h2 { color: var(--color-on-deep); }
+.half--flip > .ph { order: 2; }
+
+.mosaic { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); grid-auto-rows: 18rem; gap: var(--space-2xs); }
+.mosaic .big { grid-area: span 2 / span 2; }
+.mosaic .wide { grid-column: span 2; }
+
+.reel { width: 100%; max-width: 25rem; height: 44rem; border: 0; }
+
+.btn { display: inline-flex; align-items: center; justify-content: center; min-height: 52px; padding: 0 var(--space-xl); border: 2px solid var(--color-accent); border-radius: var(--radius-pill); background: var(--color-accent); color: var(--color-accent-ink); font-weight: 600; white-space: nowrap; text-decoration: none; cursor: pointer; transition: background-color var(--dur-short) var(--ease-out), transform var(--dur-micro) var(--ease-out); }
+.btn:hover { background: var(--color-accent-2); border-color: var(--color-accent-2); }
+.btn:active { transform: translateY(1px); }
+.btn:disabled { opacity: 0.55; cursor: not-allowed; }
+.btn--quiet { background: transparent; border-color: var(--color-on-deep); color: var(--color-on-deep); }
+.btn--quiet:hover { background: var(--color-on-deep); border-color: var(--color-on-deep); color: var(--color-deep); }
+
+.btn--line { background: transparent; color: var(--color-ink); border-color: var(--color-ink); }
+.btn--line:hover { color: var(--color-accent-ink); }
+.events + p { margin-bottom: var(--space-md); }
+form { display: grid; gap: var(--space-md); }
+label { display: grid; gap: var(--space-2xs); font-weight: 600; }
+input, textarea { width: 100%; min-height: 52px; padding: var(--space-sm); border: 2px solid var(--color-rule-2); border-radius: var(--radius-card); background: var(--color-paper); color: var(--color-ink); }
+
+.booking { display: block; width: 100%; height: max(40rem, 100svh - 12rem); border: 0; }
+.booking__out { padding-block: var(--space-md); }
+.pagehead { padding-block: var(--space-2xl) var(--space-xl); }
+.events { list-style: none; margin: 0 0 var(--space-lg); padding: 0; }
+.events li { display: grid; grid-template-columns: 14rem minmax(0, 1fr) auto; gap: var(--space-xl); align-items: center; padding-block: var(--space-xl); border-top: 2px solid var(--color-ink); }
+.events h2 { font-size: var(--text-3xl); }
+.events h2 + p { margin-top: var(--space-xs); }
+.when { font-weight: 600; color: var(--color-accent); }
+
+.foot .container { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: var(--space-md); padding-block: var(--space-2xl); }
+.foot__name { font: var(--display-weight) var(--text-2xl)/1.1 var(--font-display); }
+.credits { width: 100%; max-width: none; font-size: var(--text-xs); }
+
+@media (max-width: 60rem) {
+  .split, .doors, .half { grid-template-columns: minmax(0, 1fr); }
+  .split { gap: var(--space-lg); }
+  .split > h2 { margin-bottom: 0; }
+  .door { height: 24rem; }
+  .half--flip > .ph { order: 0; }
+  .mosaic { grid-template-columns: repeat(2, minmax(0, 1fr)); grid-auto-rows: 11rem; }
+  .events li { grid-template-columns: minmax(0, 1fr); gap: var(--space-sm); justify-items: start; }
+}
+@media (max-width: 40rem) { nav { width: 100%; justify-content: space-between; gap: var(--space-xs); } }
+/* stand-in crops: keep another group's banner and a Berlin landmark out of frame; delete with the stand-ins */
+.banner { overflow: hidden; }
+.banner > .ph--floor { transform: scale(1.5); transform-origin: 15% 100%; }
+.half > .ph--floor, .mosaic .ph--floor { object-position: 0% 100%; }
+.half:has(> .ph--floor) { overflow: hidden; }
+.ph--night { object-position: 50% 100%; }
+.door > .ph--night { transform: scale(1.45); transform-origin: 50% 100%; }
+.door:hover > .ph--night { transform: scale(1.51); }
+.banner > .ph--couple { object-position: 50% 40%; }
+.half > div > p:last-child { margin-top: var(--space-xl); }

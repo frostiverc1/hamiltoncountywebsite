@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Book | Hamilton County Latin Dance</title>
+<meta name="description" content="Book Latin dance socials and classes.">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@800&amp;family=Hanken+Grotesk:wght@400;600&amp;display=swap">
+<link rel="stylesheet" href="site.css?v=14">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="deep"><div class="container top"><a class="home" href="index.html"><span class="logo"><img src="hamiltoncountylatindance_logo_lowres.jpg" alt="Hamilton County Latin Dance" width="150" height="150"></span></a><nav aria-label="Main"><a href="index.html">Home</a><a href="about.html">About</a><a href="services.html">Services</a><a href="gallery.html">Gallery</a><a href="events.html" aria-current="page">Events</a></nav></div></header>
+<div class="band" aria-hidden="true"></div>
+<main id="main" tabindex="-1">
+<h1 class="visually-hidden">Book a spot</h1>
+<iframe class="booking" src="https://activepass.app/club-book?club_id=158&amp;category=training&amp;tag=group&amp;name=Hamilton%20County%20Latin%20Dance&amp;color=172360&amp;font=Hanken%20Grotesk" title="Booking on ActivePass" allow="payment"></iframe>
+<p class="container booking__out">Booking not working here? <a href="https://activepass.app/club-book?club_id=158&amp;category=training&amp;tag=group&amp;name=Hamilton%20County%20Latin%20Dance&amp;color=172360&amp;font=Hanken%20Grotesk">Open it on ActivePass</a></p>
+<script>
+var frame = document.querySelector('.booking'), out = document.querySelector('.booking__out a');
+var event = /^\?event=(\d+\/\d+)$/.exec(location.search);
+if (event) frame.src = out.href = 'https://activepass.app/dl/event/' + event[1];
+// ActivePass only takes a web address for the logo, and its firewall rejects localhost, so it shows once the site is online
+if (!event && location.protocol === 'https:' && location.hostname !== 'localhost') {
+  var logo = '&logo=' + encodeURIComponent(new URL('logo-mark.svg', location.href));
+  frame.src += logo;
+  out.href += logo;
+}
+</script>
+</main>
+<div class="band" aria-hidden="true"></div>
+<footer class="deep foot"><div class="container">
+<p class="foot__name">Hamilton County Latin Dance</p>
+<p><a href="mailto:hamiltoncountylatindance@gmail.com">hamiltoncountylatindance@gmail.com</a></p>
+<p class="links"><a href="https://www.instagram.com/hamiltoncountylatindance">Instagram</a><a href="https://www.facebook.com/share/1AEWHG5sTY/">Facebook</a><a href="index.html#contact">Contact</a></p>
+<!-- <p class="credits">Stand-in photos: <a href="https://commons.wikimedia.org/wiki/File:Strandbar_berlin.jpg">Bernd Schönberger</a> (CC BY-SA 4.0)</p> -->
+</div></footer>
+</body>
+</html>

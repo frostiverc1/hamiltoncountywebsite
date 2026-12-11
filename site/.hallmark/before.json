@@ -1,0 +1,162 @@
+{
+ "v": 1,
+ "at": "2026-12-11T05:26:42.229Z",
+ "scope": "page",
+ "summary": {
+  "fails": 0,
+  "reflex": 0,
+  "warns": 0
+ },
+ "files": {
+  "about.html": {
+   "handlers": [],
+   "links": [
+    "about.html",
+    "events.html",
+    "gallery.html",
+    "https://www.facebook.com/share/1AEWHG5sTY/",
+    "https://www.instagram.com/hamiltoncountylatindance",
+    "index.html",
+    "index.html#contact",
+    "mailto:hamiltoncountylatindance@gmail.com",
+    "services.html"
+   ],
+   "fields": [],
+   "hooks": [],
+   "ids": [
+    "t"
+   ],
+   "scripts": []
+  },
+  "events.html": {
+   "handlers": [],
+   "links": [
+    "about.html",
+    "events.html",
+    "gallery.html",
+    "https://activepass.app/club-book?club_id=CLUB_ID&amp;category=training&amp;tag=group",
+    "https://www.facebook.com/share/1AEWHG5sTY/",
+    "https://www.instagram.com/hamiltoncountylatindance",
+    "index.html",
+    "index.html#contact",
+    "mailto:hamiltoncountylatindance@gmail.com",
+    "services.html"
+   ],
+   "fields": [],
+   "hooks": [],
+   "ids": [
+    "t"
+   ],
+   "scripts": []
+  },
+  "gallery.html": {
+   "handlers": [],
+   "links": [
+    "about.html",
+    "events.html",
+    "gallery.html",
+    "https://www.facebook.com/share/1AEWHG5sTY/",
+    "https://www.instagram.com/hamiltoncountylatindance",
+    "index.html",
+    "index.html#contact",
+    "mailto:hamiltoncountylatindance@gmail.com",
+    "services.html"
+   ],
+   "fields": [],
+   "hooks": [],
+   "ids": [
+    "t"
+   ],
+   "scripts": []
+  },
+  "index.html": {
+   "handlers": [],
+   "links": [
+    "about.html",
+    "events.html",
+    "gallery.html",
+    "https://www.facebook.com/share/1AEWHG5sTY/",
+    "https://www.instagram.com/hamiltoncountylatindance",
+    "index.html",
+    "index.html#contact",
+    "mailto:hamiltoncountylatindance@gmail.com",
+    "services.html"
+   ],
+   "fields": [
+    "email",
+    "message",
+    "name"
+   ],
+   "hooks": [],
+   "ids": [
+    "contact",
+    "contact-form",
+    "form-note",
+    "t"
+   ],
+   "scripts": []
+  },
+  "services.html": {
+   "handlers": [],
+   "links": [
+    "about.html",
+    "events.html",
+    "gallery.html",
+    "https://activepass.app/club-book?club_id=CLUB_ID&amp;category=training&amp;tag=group",
+    "https://www.facebook.com/share/1AEWHG5sTY/",
+    "https://www.instagram.com/hamiltoncountylatindance",
+    "index.html",
+    "index.html#contact",
+    "mailto:hamiltoncountylatindance@gmail.com",
+    "services.html"
+   ],
+   "fields": [],
+   "hooks": [],
+   "ids": [
+    "t"
+   ],
+   "scripts": []
+  }
+ },
+ "wiring": {
+  "handlers": [],
+  "links": [
+   "about.html",
+   "events.html",
+   "gallery.html",
+   "https://activepass.app/club-book?club_id=CLUB_ID&amp;category=training&amp;tag=group",
+   "https://www.facebook.com/share/1AEWHG5sTY/",
+   "https://www.instagram.com/hamiltoncountylatindance",
+   "index.html",
+   "index.html#contact",
+   "mailto:hamiltoncountylatindance@gmail.com",
+   "services.html"
+  ],
+  "fields": [
+   "email",
+   "message",
+   "name"
+  ],
+  "hooks": [],
+  "ids": [
+   "contact",
+   "contact-form",
+   "form-note",
+   "t"
+  ]
+ },
+ "scripts": {
+  "index.html": {
+   "queried": [
+    "#contact-form",
+    "#form-note"
+   ],
+   "hooked": [
+    "#contact-form",
+    "#form-note"
+   ],
+   "hides": false
+  }
+ },
+ "pages": {}
+}
